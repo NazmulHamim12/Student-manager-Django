@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adding student</title>
+</head>
+<body>
+
+    <h3>Add your students</h3>
+
+    <form action="" method="post" enctype="multipart/form-data">
+        {% csrf_token %}
+
+        <label for="">Name:</label>
+        <input type="text" name="name"> <br><br>
+
+         <label for="">Class:</label>
+        <input type="text" name="class"> <br><br>
+
+                <label for="">Registration no.:</label>
+        <input type="text" name="reg"> <br><br>
+
+                <label for="">Phone Number:</label>
+        <input type="text" name="phone"> <br><br>
+
+                <label for="">img:</label>
+        <input type="file" name="img" id="">     
+        <br><br>
+        
+        <button type="submit">Submit</button>
+
+    </form>
+    
+</body>
+</html>

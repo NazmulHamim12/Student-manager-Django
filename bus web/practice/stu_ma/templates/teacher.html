@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <h2 align="center"> Welcome Teacher</h2>
+
+   <br><br>
+
+    <p>
+      <b>Name:</b>{{user.name}}
+    </p>
+    <p><b>Role:Teacher</b></p>
+
+
+   <br><br>
+
+   <p><b>Your Features:</b></p>
+   <ul>
+    <li><a href="{% url 'student_add' %}">Add students</a></li>
+    <li><a href="{% url 'result_add' %}">Add Result</a></li>
+    <li><a href=" {% url 'money_add' %} ">Add Money_detail</a></li>
+   </ul>
+</body>
+</html>
